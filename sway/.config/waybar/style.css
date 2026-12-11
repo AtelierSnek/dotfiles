@@ -75,7 +75,7 @@ window#waybar {
 #waybar {
   background: @color0;
   color: @light;
-  font-family: FiraCode Nerd Font, Terminus, Siji;
+  font-family: Fira Code Retina, Fira Code, FiraCode Nerd Font, Terminus, Siji;
   font-size: 11pt;
   font-weight: bold;
 }
