@@ -81,13 +81,15 @@ window#waybar {
 }
 
 
-
-.modules-center {
-  font-weight: normal;
-}
 .modules-left,
 .modules-center,
 .modules-right {
+  color: @dark;
+}
+
+.modules-center {
+  font-weight: normal;
+  color: @light;
 }
 
 
@@ -181,12 +183,10 @@ window#waybar {
   /*font-weight: bold;*/
   padding-left: 4px;
   padding-right: 4px;
-  color: @dark;
   background: @workspaces;
 }
 
 #idle_inhibitor {
-  color: @dark;
   background: @workspaces;
   padding-left: 8px;
   padding-right: 10px;
@@ -210,37 +210,30 @@ window#waybar {
 #pulseaudio,
 #sndio {
   background: @sound;
-  color: @dark;
 }
 
 #network {
   background: @network;
-  color: @dark;
 }
 
 #memory {
   background: @memory;
-  color: @dark;
 }
 
 #cpu {
   background: @cpu;
-  color: @dark;
 }
 
 #temperature {
   background: @temp;
-  color: @dark;
 }
 
 #language,#disk {
   background: @disk;
-  color: @dark;
 }
 
 #battery {
   background: @battery;
-  color: @dark;
 }
 
 #tray {
@@ -254,12 +247,10 @@ window#waybar {
 
 #clock.date {
   background: @time;
-  color: @dark;
 }
 
 #clock.time {
   background: @time;
-  color: @dark;
 }
 
 #pulseaudio.muted {
